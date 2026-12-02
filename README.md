@@ -1,8 +1,6 @@
 # Ex.No.9 Exploration of Prompting Techniques for Video Generation
 
-# Date:
-
-# Reg. No.:
+# Reg. No.: 212225040024
 
 # Aim:
 
